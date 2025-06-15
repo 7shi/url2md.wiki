@@ -4,7 +4,7 @@
 - **Classified**: 307 (100.0%)
 - **Unclassified**: 0 (0.0%)
 
-# Theme Distribution
+# Themes
 
 - **歴史言語学・語源学**: 128 URLs (41.7%)
 - **個別言語研究**: 90 URLs (29.3%)
@@ -413,68 +413,17 @@
 
 ### ラテン語
 
-- [Interlinear Texts Library - InterlinearBooks.com](https://interlinearbooks.com/library/)  
-  多様な言語のインターリニア形式バイリンガルテキストライブラリ。
-
-- [Indo-European Dictionaries Links](https://tied.verbix.com/dictionary.html)  
-  インド・ヨーロッパ語族を中心とした多様な言語のオンライン辞書リンク集。
-
-- [Dictionaries and Glossaries: Getting Started - Medieval Studies and Research - Research Guides at University of Southern California](https://libguides.usc.edu/MedRenMSSandRareMatStudies/dictionariesandglossaries)  
-  中世研究のためのデジタル・印刷辞書と用語集ガイド。
-
-- [phonetika (φωνητικά)](http://toxa.cocolog-nifty.com/phonetika/)  
-  古典ギリシャ語を中心に、多言語、哲学、神秘学、天文、音楽を扱う個人ブログ。
-
-- [真理子日曜学校](https://www.babelbible.net/mariko/mariko.cgi)  
-  聖書、宗教音楽、言語学習（多言語辞書・ツール）を提供するキリスト教関連の個人サイト。
-
-- [Latin, French, Spanish, Italian, Portuguese, Rumanian,ロマンス系言語逆引き動詞活用、ラテン語,フランス語,スペイン語,イタリア語,ポルトガル語,ルーマニア語,ブログ](http://www7b.biglobe.ne.jp/~romanceverbs/)  
-  ロマンス系言語の動詞活用を助けるExcelソフトの紹介。
-
 - [Medieval Languages | MEMSLib](https://www.memslib.co.uk/languages-home)  
   MEMSLibが提供する中世言語の学習リソースと研究フォーラムのハブ。
-
-- [Библиотека Руслана Хазарзара - Библеистика](http://khazarzar.skeptik.net/books/index.htm)  
-  聖書学、古代ユダヤ教・初期キリスト教に関する膨大な文献集。
-
-- [Wörterbücher – Mediaevum.de](https://www.mediaevum.de/links/woerterbuecher)  
-  古ドイツ語研究のためのオンライン辞書リンク集を提供。
-
-- [Ancient Languages - Biblical Studies](https://biblicalstudies.org.uk/blog/biblical-studies-links/ancient-languages/)  
-  聖書研究のための古代語（ギリシャ語、ヘブライ語、アラム語、シリア語、ラテン語）の包括的学術リソース集。
-
-- [Vittore Pisani: Crestomazia Indeuropea](https://ia600605.us.archive.org/9/items/VittorePisaniCrestomaziaIndeuropea/Vittore%20Pisani%20Crestomazia%20Indeuropea.pdf)  
-  インド・ヨーロッパ諸語の比較言語学研究のための選集。
 
 - [辞書](https://web.archive.org/web/20190323092928/http://www.geocities.co.jp/Bookend-Ohgai/9966/dictionary.htm)  
   中世史研究に役立つ語学・歴史学の辞書・事典リスト。
 
-- [ラテン語からフランス語へ](https://web.archive.org/web/20110821224448/http://park1.aeonnet.ne.jp/%7Ememoria/lingua/index.html)  
-  ラテン語からフランス語が生まれる歴史的経緯と関連言語を解説。
-
-- [Polis – The Jerusalem Institute of Languages and Humanities](https://www.polisjerusalem.org/)  
-  古代・セム系言語教育と人文学刷新に特化した機関。
-
-- [Marcion - software to study the Gnostic scriptures](http://marcion.sourceforge.net/#top)  
-  古代言語とグノーシス文献の研究を支援する教育ソフトウェア「Marcion」の公式サイト。
-
-- [スペイン語の歴史/スペイン語略年表](http://www.rondely.com/esp/his/tmline.htm)  
-  スペイン語がラテン語から現代に至るまでの歴史を年表形式で解説。
-
 - [みちの駅：ラテン語・古ノルド語・ギリシア語 - 古典言語の学習で迷わないために](http://origine-mundi.xyz/)  
   ラテン語、古ノルド語、ギリシア語の学習を支援する専門ブログ。
 
-- [Marcion download | SourceForge.net](https://sourceforge.net/projects/marcion/)  
-  コプト語、ギリシャ語、ラテン語などの古代言語学習を支援する統合ソフトウェア。
-
 - [Home | Latin dictionaries](https://latin-dict.github.io/)  
   デジタル化されたラテン語・ギリシャ語辞書を提供するウェブサイト。
-
-- [Logeionについて: 古典語辞書・リソース統合プラットフォーム](https://logeion.uchicago.edu/about)  
-  古典ギリシャ語・ラテン語辞書を統合したオンラインプラットフォーム。
-
-- [LSJ](https://lsj.gr/wiki/Main_Page)  
-  古代ギリシャ語とラテン語のオンライン辞書LSJ.grの概要。
 
 - [FrontPage - 松浦高志のWikiページ](https://museion.sakura.ne.jp/wiki/)  
   松浦高志氏の個人Wikiページで、西洋古典学読書会や技術系情報を提供。
@@ -487,17 +436,26 @@
 
 ### ギリシャ語
 
+- [phonetika (φωνητικά)](http://toxa.cocolog-nifty.com/phonetika/)  
+  古典ギリシャ語を中心に、多言語、哲学、神秘学、天文、音楽を扱う個人ブログ。
+
+- [Ancient Languages - Biblical Studies](https://biblicalstudies.org.uk/blog/biblical-studies-links/ancient-languages/)  
+  聖書研究のための古代語（ギリシャ語、ヘブライ語、アラム語、シリア語、ラテン語）の包括的学術リソース集。
+
 - [Greek Word Study Tool](http://www.perseus.tufts.edu/hopper/morph?l=%CF%80%CF%81%CE%BF%CF%83%CF%84%CE%B1%CE%B3%CE%AE&amp;la=greek#Perseus:text:1999.04.0058:entry=prosta/ssw-contents)  
   古代ギリシャ語の単語「προστάσσω」と「προσταγή」の形態分析ツール。
 
 - [Greek for Beginners, with New Testament; John 1:1 - YouTube](https://www.youtube.com/watch?v=0-NpWHK3CZc)  
   新約聖書「ヨハネによる福音書1章1節」を用いたギリシャ語入門。
 
-- [2-Letter Lookup Lexicon for Biblical Hebrew and Greek](http://www.2letterlookup.com/)  
-  聖書ヘブライ語とギリシャ語の2文字ルックアップ辞書サイト。
-
 - [Greek Word Study Tool](http://www.perseus.tufts.edu/hopper/morph?l=v%C3%ADgi&amp;la=non&amp;prior=vera)  
   ペルセウスのギリシャ語単語学習ツールで、検索結果がありませんでした。
+
+- [Logeionについて: 古典語辞書・リソース統合プラットフォーム](https://logeion.uchicago.edu/about)  
+  古典ギリシャ語・ラテン語辞書を統合したオンラインプラットフォーム。
+
+- [LSJ](https://lsj.gr/wiki/Main_Page)  
+  古代ギリシャ語とラテン語のオンライン辞書LSJ.grの概要。
 
 - [μαντικήの読み方・発音・意味｜占い・運勢判断のギリシャ語：ネーミング辞典](https://naming-dic.com/word/el/18546890)  
   「占い・運勢判断」のギリシャ語「マンティケー」を掲載し、関連語も紹介する辞典ページ。
@@ -531,6 +489,9 @@
 
 ### ドイツ語
 
+- [Wörterbücher – Mediaevum.de](https://www.mediaevum.de/links/woerterbuecher)  
+  古ドイツ語研究のためのオンライン辞書リンク集を提供。
+
 - [Althochdeutsches Wörterbuch](http://awb.saw-leipzig.de/cgi/WBNetz/wbgui_py?sigle=AWB)  
   ザクセン科学アカデミーによる古高ドイツ語オンライン辞典。
 
@@ -542,9 +503,6 @@
 
 - [オトフリートの福音書 - 株式会社大学書林](http://www.daigakusyorin.co.jp/book/b11940.html)  
   9世紀古高ドイツ語文学『オトフリートの福音書』の対訳詳注版。
-
-- [sagemære](https://sagemaere.libsyn.com/webpage/category/Heliand)  
-  古ザクセン語聖書叙事詩『ヘーリアント』のオーディオ録音と解説。
 
 - [Althochdeutsches Wörterbuch](http://awb.saw-leipzig.de/cgi/WBNetz/wbgui_py?sigle=AWB&amp;mode=Gliederung&amp;lemid=AL00219#XAL00219)  
   古高ドイツ語の網羅的なオンライン辞典と包括的な出典目録。
@@ -560,29 +518,17 @@
 
 ### 英語
 
-- [祈祷文集](http://www.orthodox-jp.com/liturgy/prayerbook/index.html#Forein)  
-  正教会の祈祷文、聖歌の楽譜、多言語対訳資料を集めた参考サイトです。
-
-- [5月 2013 | マイナーな語学の話とか](https://web.archive.org/web/20140530181352/http://medomedospot.blogspot.jp/2013_05_01_archive.html)  
-  多様な言語の学習教材（辞書、文法書、会話集、アプリ）を詳細に批評・紹介。
+- [Dictionaries and Glossaries: Getting Started - Medieval Studies and Research - Research Guides at University of Southern California](https://libguides.usc.edu/MedRenMSSandRareMatStudies/dictionariesandglossaries)  
+  中世研究のためのデジタル・印刷辞書と用語集ガイド。
 
 - [The Lord's Prayer](http://www.ruf.rice.edu/~kemmer/Words04/history/paternoster.html)  
   主の祈りの古英語から現代英語への変遷を示す資料
-
-- [マルタ語を知ると留学はもっと楽しくなる！マルタ語と現地の言語事情 | マルタ留学に詳しすぎるマルタマルタドットコム](https://maltamalta.com/2880/)  
-  マルタの公用語（英語・マルタ語）と多言語事情、留学の楽しみ方を解説。
-
-- [бумакопанiя](http://dadako.narod.ru/paperpoe.htm)  
-  GoldenDictとABBYY Lingvo用多言語・分野別辞書集。
 
 - [Old English–Modern English dictionary: Translation of the word "gedon"](http://www.majstro.com/dictionaries/Old%20English-English/gedon)  
   古英語「gedon」の現代英語訳を提供する辞書ページ。
 
 - [#66. '''過去現在動詞'''](http://user.keio.ac.jp/~rhotta/hellog/2009-07-03-1.html)  
   過去現在動詞の定義、古英語での例、および屈折の特徴を解説。
-
-- [yo pienso así - English translation – Linguee](http://www.linguee.com/spanish-english/translation/yo+pienso+as%C3%AD.html)  
-  スペイン語「yo pienso así」の英語翻訳と用例を掲載した辞書ページ。
 
 - [英語の複数形watersやmoneiesはおかしいですか？数... - Yahoo!知恵袋](https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10120677790)  
   英語の不可算名詞「water」「money」に複数形「s」が付くことの可否とその意味変化についてのQ&A。
@@ -598,8 +544,14 @@
 
 ### スペイン語
 
-- [ロマンス語比較辞典 - 株式会社大学書林](http://www.daigakusyorin.co.jp/book/b553783.html)  
-  フランス語、イタリア語、スペイン語、ポルトガル語、ルーマニア語の比較辞典。
+- [5月 2013 | マイナーな語学の話とか](https://web.archive.org/web/20140530181352/http://medomedospot.blogspot.jp/2013_05_01_archive.html)  
+  多様な言語の学習教材（辞書、文法書、会話集、アプリ）を詳細に批評・紹介。
+
+- [スペイン語の歴史/スペイン語略年表](http://www.rondely.com/esp/his/tmline.htm)  
+  スペイン語がラテン語から現代に至るまでの歴史を年表形式で解説。
+
+- [yo pienso así - English translation – Linguee](http://www.linguee.com/spanish-english/translation/yo+pienso+as%C3%AD.html)  
+  スペイン語「yo pienso así」の英語翻訳と用例を掲載した辞書ページ。
 
 - [Salir Conjugation | Conjugate Salir in Spanish](http://www.spanishdict.com/conjugate/salir)  
   スペイン語動詞「salir」のあらゆる時制と人称での活用形を網羅。
@@ -618,22 +570,30 @@
 - [フスハー(正則語) 文法 動詞完了形：第二語根弱動詞，重語根動詞の人称変化：解説](http://www.coelang.tufs.ac.jp/mt/ar/gmod/contents/explanation/053.html)  
   フスハー語の完了形における第二語根弱動詞と重語根動詞の人称変化を解説。
 
-- [オスマン語文法読本 - 株式会社大学書林](http://www.daigakusyorin.co.jp/book/b12117.html)  
-  現代トルコ語既習者向けのオスマン語入門文法書。
-
-- [１３７．マルタの墓 : アルザスのこちら側](https://schweigende-ente.blog.jp/archives/37198130.html)  
-  マルタ語のセム語としての起源、複雑な歴史と言語意識、正書法確立の経緯を解説。
-
 - [Alladin](http://www.linca.info/alladin/)  
   アラビア語の語根・単語・活用形検索が可能な高速オンライン辞書検索エンジン。
 
 - [The Quranic Arabic Corpus - Translation](https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=7)  
   クルアーン第1章1節の7つの英訳と詳細な言語リソース。
 
+### ヘブライ語
+
+- [Библиотека Руслана Хазарзара - Библеистика](http://khazarzar.skeptik.net/books/index.htm)  
+  聖書学、古代ユダヤ教・初期キリスト教に関する膨大な文献集。
+
+- [Polis – The Jerusalem Institute of Languages and Humanities](https://www.polisjerusalem.org/)  
+  古代・セム系言語教育と人文学刷新に特化した機関。
+
+- [2-Letter Lookup Lexicon for Biblical Hebrew and Greek](http://www.2letterlookup.com/)  
+  聖書ヘブライ語とギリシャ語の2文字ルックアップ辞書サイト。
+
 ### フランス語
 
-- [コルシカ語基礎語彙集: 日・仏・伊語対照 | 菅田 茂昭 |本 | 通販 | Amazon](https://www.amazon.co.jp/dp/4475011612/)  
-  コルシカ語の基礎語彙を日・仏・伊語で対照解説した書籍。
+- [ロマンス語比較辞典 - 株式会社大学書林](http://www.daigakusyorin.co.jp/book/b553783.html)  
+  フランス語、イタリア語、スペイン語、ポルトガル語、ルーマニア語の比較辞典。
+
+- [ラテン語からフランス語へ](https://web.archive.org/web/20110821224448/http://park1.aeonnet.ne.jp/%7Ememoria/lingua/index.html)  
+  ラテン語からフランス語が生まれる歴史的経緯と関連言語を解説。
 
 - [venir - Conjugaison du verbe venir](http://leconjugueur.lefigaro.fr/conjugaison/verbe/venir.html)  
   フランス語動詞「venir」の全活用形、定義、類語、関連情報を提供。
@@ -643,20 +603,14 @@
 
 ### 日本語
 
-- [Monumenta Altaica](http://web.archive.org/web/20150708061315/http://altaica.narod.ru/index.htm)  
-  アルタイ諸語の文献、辞書、文法、研究論文を提供する専門サイト。
+- [祈祷文集](http://www.orthodox-jp.com/liturgy/prayerbook/index.html#Forein)  
+  正教会の祈祷文、聖歌の楽譜、多言語対訳資料を集めた参考サイトです。
 
 - [梗概(コウガイ)とは？ 意味や使い方 - コトバンク](https://kotobank.jp/word/%E6%A2%97%E6%A6%82-494258)  
   「梗概」とは、物語などのあらすじや大略を意味する日本語の単語。
 
 - [JP ↔ LT Žodynas / 辞書](http://jishokun.lt/index.php)  
   7万項目以上を収録する初の包括的な日本語-リトアニア語オンライン辞書。
-
-- [Estonian-Japanese dictionary](http://web.archive.org/web/20090216113945/http://www.kmatsum.info/eesti/sonastik/index.html)  
-  松村一登氏による個人作成のオンラインエストニア語小辞典のトップページ。
-
-- [古典中国語コーパスの応用研究](http://kanji.zinbun.kyoto-u.ac.jp/~yasuoka/kyodokenkyu/)  
-  古典中国語コーパス応用研究班の活動ログと関連技術資料。
 
 - [Dictionary & Thesaurus](https://vaneralper.com/japoncaturkcesozluk/index.php)  
   日本語とトルコ語の相互検索が可能なオンライン辞書。
@@ -669,26 +623,80 @@
 
 ### 古ノルド語
 
-- [当サイトのアイスランド語表記法](http://armis.s57.xrea.com/misc/lingua/icelandic.htm)  
-  古ノルド語と現代アイスランド語の表記・発音規則を解説。
-
 - [Skaldic Poetry of the Scandinavian Middle Ages :: The Skaldic Project](https://skaldic.org/m.php?p=skaldic)  
   中世ノルド・アイスランド語スカルド詩の国際編集プロジェクト
 
 ### サンスクリット語
+
+- [Vittore Pisani: Crestomazia Indeuropea](https://ia600605.us.archive.org/9/items/VittorePisaniCrestomaziaIndeuropea/Vittore%20Pisani%20Crestomazia%20Indeuropea.pdf)  
+  インド・ヨーロッパ諸語の比較言語学研究のための選集。
 
 - [リーディング - サンスクリットの文章を読むページ](https://www.manduuka.net/sanskrit/reading/index.htm)  
   サンスクリット語の多岐にわたる文章を読解・学習するための資料集です。
 
 ### ロシア語
 
+- [бумакопанiя](http://dadako.narod.ru/paperpoe.htm)  
+  GoldenDictとABBYY Lingvo用多言語・分野別辞書集。
+
 - [初歩のロシア語（’２２）｜放送大学](https://bangumi.ouj.ac.jp/v4/bslife/detail/14900281.html)  
   ロシア語の文字、発音、基礎文法を自然な会話や手紙で学び、ロシア文学も紹介。
 
+### 古ザクセン語
+
+- [sagemære](https://sagemaere.libsyn.com/webpage/category/Heliand)  
+  古ザクセン語聖書叙事詩『ヘーリアント』のオーディオ録音と解説。
+
+### アイスランド語
+
+- [当サイトのアイスランド語表記法](http://armis.s57.xrea.com/misc/lingua/icelandic.htm)  
+  古ノルド語と現代アイスランド語の表記・発音規則を解説。
+
 ### コプト語
+
+- [Marcion - software to study the Gnostic scriptures](http://marcion.sourceforge.net/#top)  
+  古代言語とグノーシス文献の研究を支援する教育ソフトウェア「Marcion」の公式サイト。
+
+- [Marcion download | SourceForge.net](https://sourceforge.net/projects/marcion/)  
+  コプト語、ギリシャ語、ラテン語などの古代言語学習を支援する統合ソフトウェア。
+
+### トルコ語
+
+- [オスマン語文法読本 - 株式会社大学書林](http://www.daigakusyorin.co.jp/book/b12117.html)  
+  現代トルコ語既習者向けのオスマン語入門文法書。
+
+### ポルトガル語
+
+- [Interlinear Texts Library - InterlinearBooks.com](https://interlinearbooks.com/library/)  
+  多様な言語のインターリニア形式バイリンガルテキストライブラリ。
+
+### シリア語
 
 - [初期キリスト教と聖書翻訳](https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/63892/1/150_03_toda.pdf)  
   東方キリスト教圏における初期の聖書翻訳（シリア語、コプト語、アルメニア語、グルジア語）を詳述。
+
+### アルタイ諸語
+
+- [Monumenta Altaica](http://web.archive.org/web/20150708061315/http://altaica.narod.ru/index.htm)  
+  アルタイ諸語の文献、辞書、文法、研究論文を提供する専門サイト。
+
+### エストニア語
+
+- [Estonian-Japanese dictionary](http://web.archive.org/web/20090216113945/http://www.kmatsum.info/eesti/sonastik/index.html)  
+  松村一登氏による個人作成のオンラインエストニア語小辞典のトップページ。
+
+### 中国語
+
+- [古典中国語コーパスの応用研究](http://kanji.zinbun.kyoto-u.ac.jp/~yasuoka/kyodokenkyu/)  
+  古典中国語コーパス応用研究班の活動ログと関連技術資料。
+
+### マルタ語
+
+- [マルタ語を知ると留学はもっと楽しくなる！マルタ語と現地の言語事情 | マルタ留学に詳しすぎるマルタマルタドットコム](https://maltamalta.com/2880/)  
+  マルタの公用語（英語・マルタ語）と多言語事情、留学の楽しみ方を解説。
+
+- [１３７．マルタの墓 : アルザスのこちら側](https://schweigende-ente.blog.jp/archives/37198130.html)  
+  マルタ語のセム語としての起源、複雑な歴史と言語意識、正書法確立の経緯を解説。
 
 ### エスペラント語
 
@@ -700,7 +708,15 @@
 - [初級ウクライナ語文法｜音声ページ｜三修社](https://www.sanshusha.co.jp/np/onsei/isbn/9784384058642/)  
   『初級ウクライナ語文法』書籍の音声ストリーミング・ダウンロードページ。ウクライナ語を基礎から学ぶための音声教材を提供。
 
+### コルシカ語
+
+- [コルシカ語基礎語彙集: 日・仏・伊語対照 | 菅田 茂昭 |本 | 通販 | Amazon](https://www.amazon.co.jp/dp/4475011612/)  
+  コルシカ語の基礎語彙を日・仏・伊語で対照解説した書籍。
+
 ### ギリシア語
+
+- [真理子日曜学校](https://www.babelbible.net/mariko/mariko.cgi)  
+  聖書、宗教音楽、言語学習（多言語辞書・ツール）を提供するキリスト教関連の個人サイト。
 
 - [ギリシャの箱（古典ギリシャ語）](https://homepage-nifty.com/suzuri/)  
   古典ギリシア語の学習記録、文法解説、関連書籍・翻訳を提供する個人サイト。
@@ -710,6 +726,16 @@
 
 - [福岡大学機関リポジトリ](https://fukuoka-u.repo.nii.ac.jp/records/2556)  
   福岡大学リポジトリに収録された水崎博明氏による古典ギリシア語文法に関する研究論文。
+
+### 動詞活用
+
+- [Latin, French, Spanish, Italian, Portuguese, Rumanian,ロマンス系言語逆引き動詞活用、ラテン語,フランス語,スペイン語,イタリア語,ポルトガル語,ルーマニア語,ブログ](http://www7b.biglobe.ne.jp/~romanceverbs/)  
+  ロマンス系言語の動詞活用を助けるExcelソフトの紹介。
+
+### 多言語
+
+- [Indo-European Dictionaries Links](https://tied.verbix.com/dictionary.html)  
+  インド・ヨーロッパ語族を中心とした多様な言語のオンライン辞書リンク集。
 
 ## 宗教学・聖書学 (37 URLs)
 
